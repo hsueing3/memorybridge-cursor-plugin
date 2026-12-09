@@ -68,6 +68,7 @@ The hosted server is the source of truth for tool names and schemas.
 - Card numbers, API keys and similar secrets found in a memory's text are redacted before it is stored. Do not save secrets on purpose.
 - You can end this connection at any time under Connected AIs in the dashboard.
 - A request to the server without a sign-in answers 401. That is expected and is how Cursor learns where to sign in.
+- Right after the first sign-in, Cursor can take a moment to list the tools. If the server shows 0 tools, reopen the plugin page or restart Cursor, then start a new chat.
 
 ## Docs
 
