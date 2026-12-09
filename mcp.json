@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "memorybridge": {
+      "type": "http",
+      "url": "https://memorybridge.ai/mcp"
+    }
+  }
+}

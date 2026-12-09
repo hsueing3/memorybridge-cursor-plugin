@@ -1,0 +1,37 @@
+{
+  "name": "memorybridge",
+  "displayName": "MemoryBridge AI",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "One memory you own, shared across Cursor and your other AI tools. Find, save and update your memories from the editor.",
+  "author": {
+    "name": "Apex Leadership Lab, LLC",
+    "email": "hello@memorybridge.ai"
+  },
+  "publisher": "MemoryBridge AI",
+  "homepage": "https://memorybridge.ai/docs/cursor",
+  "repository": "https://github.com/hsueing3/memorybridge-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "memorybridge",
+    "memory",
+    "ai-memory",
+    "context",
+    "preferences",
+    "notes",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "memory",
+    "context",
+    "productivity",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/",
+  "commands": "./commands/"
+}
